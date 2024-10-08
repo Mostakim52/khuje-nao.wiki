@@ -87,7 +87,6 @@ It is accessible now!!
 
 #### **4. API Documentation Page**
 
-```markdown
 # API Documentation
 
 This section outlines the API endpoints used by the **Khuje Nao** app for lost-and-found functionality.
@@ -121,36 +120,34 @@ GET /api/lost-items
     "is_found": true
   }
 ]
-```
 POST /api/lost-items
 
 Report a new lost item.
 
 Request:
-```bash
-POST /api/lost-items
+   ```bash
+   POST /api/lost-items
+   ```
 Body:
-```json
-{
-  "name": "Wallet",
-  "description": "Black leather wallet",
-  "location": "NSU Campus"
-}
-```
+   ```json
+   {
+     "name": "Wallet",
+     "description": "Black leather wallet",
+     "location": "NSU Campus"
+   }
+   ```
 Response:
-```json
-{
-  "success": true,
-  "message": "Lost item reported successfully."
-}
-```
-```
-Other endpoints include item retrieval, user management, and more.
+   ```json
+   {
+     "success": true,
+     "message": "Lost item reported successfully."
+   }
+   ```
 
+Other endpoints include item retrieval, user management, and more.
 
 #### **5. Contribution Guidelines Page**
 
-```markdown
 # Contribution Guidelines
 
 We welcome contributions to the **Khuje Nao** app! Follow these steps to contribute:
@@ -173,11 +170,9 @@ Code Style
 
 Reporting Issues
 Please use the Issues tab in the repository to report bugs or suggest features.
-```
 
 #### **6. License Page**
 
-```markdown
+
 # License
 
-```
