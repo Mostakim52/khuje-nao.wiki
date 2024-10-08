@@ -120,6 +120,7 @@ GET /api/lost-items
     "is_found": true
   }
 ]
+```
 POST /api/lost-items
 
 Report a new lost item.
