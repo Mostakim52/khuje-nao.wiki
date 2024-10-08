@@ -121,7 +121,7 @@ GET /api/lost-items
   }
 ]
 ```
-##POST /api/lost-items
+# POST /api/lost-items
 
 Report a new lost item.
 
@@ -172,7 +172,7 @@ Code Style
 Reporting Issues
 Please use the Issues tab in the repository to report bugs or suggest features.
 
-# **6. License Page**
+# License Page
 
 
 #### License
