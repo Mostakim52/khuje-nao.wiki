@@ -18,3 +18,15 @@ Industry-Standard: Trusted and widely used in professional environments.
 
 
 ## Installation Link: [Doxygen](https://www.doxygen.nl/download.html)
+
+## Documentation example:
+
+### Source code:
+![python](https://github.com/user-attachments/assets/fb999b9e-8539-4f3b-ba94-aa8ef49406ca)
+
+
+### HTML Documentation:
+![docu](https://github.com/user-attachments/assets/f91e38c4-344a-470b-9ce4-6d1809fb06cf)
+
+
+
