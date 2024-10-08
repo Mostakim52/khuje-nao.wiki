@@ -45,8 +45,8 @@ Follow these steps to install and run the **Khuje Nao** app on your local machin
 
 ## Prerequisites
 - **Flutter SDK** (for frontend development)
-- **Python 3.x** (for backend development)
-- **SQLite** or another database for storage
+- **Python 3.12** (for backend development)
+- **MongoDB** (for database)
 
 ### Frontend (Flutter)
 1. Clone the repository:
@@ -65,7 +65,119 @@ Follow these steps to install and run the **Khuje Nao** app on your local machin
 
 ### Backend (Python)
 
+1. Go to the backend folder:
+   ```bash
+   cd khuje-nao/backend
+   ```
+2. Create a virtual environment:
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+3. Install the Python dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Run the backend server:
+   ```bash
+   python run.py
+   ```
+It is accessible now!!
 
 
+#### **4. API Documentation Page**
+
+```markdown
+# API Documentation
+
+This section outlines the API endpoints used by the **Khuje Nao** app for lost-and-found functionality.
+
+## Base URL
+http://localhost:5000/api
+
+### **GET /api/lost-items**
+
+Fetch all reported lost items.
+
+**Request**: 
+
+GET /api/lost-items
+
+**Response**:
+```json
+[
+  {
+    "id": 1,
+    "name": "Wallet",
+    "description": "Black leather wallet",
+    "location": "NSU Campus",
+    "is_found": false
+  },
+  {
+    "id": 2,
+    "name": "Laptop",
+    "description": "Dell XPS",
+    "location": "Library",
+    "is_found": true
+  }
+]
+```
+POST /api/lost-items
+Report a new lost item.
+
+Request:
+```bash
+POST /api/lost-items
+```
+Body:
+```json
+{
+  "name": "Wallet",
+  "description": "Black leather wallet",
+  "location": "NSU Campus"
+}
+```
+Response:
+```json
+{
+  "success": true,
+  "message": "Lost item reported successfully."
+}
+```
+```
+Other endpoints include item retrieval, user management, and more.
 
 
+#### **5. Contribution Guidelines Page**
+
+```markdown
+# Contribution Guidelines
+
+We welcome contributions to the **Khuje Nao** app! Follow these steps to contribute:
+
+### How to Contribute
+1. Fork the repository.
+2. Create a feature branch:
+   ```bash
+   git checkout -b feature/your-feature
+   ```
+3. Make your changes and commit:
+   ```bash
+   git commit -m "Add new feature"
+   ```
+4. Push your branch and create a Pull Request.
+
+Code Style
+ * Follow the PEP 8 style guide for Python code.
+ * Follow Dart style for Flutter code.
+
+Reporting Issues
+Please use the Issues tab in the repository to report bugs or suggest features.
+```
+
+#### **6. License Page**
+
+```markdown
+# License
+
+```
