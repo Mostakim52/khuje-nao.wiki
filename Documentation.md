@@ -21,4 +21,23 @@ This wiki provides all the necessary information about the "Khuje Nao" lost-and-
 - **Backend**: Python (Flask/FastAPI)
 - **Database**: MongoDB
 
+# Features
+
+"Khuje Nao" offers the following features:
+
+1. login/logout/signup (Maybe add OTP)
+2. Lost item reporting (Inner feature - Includes image upload with GPS location with a small map)
+3. Found item reporting (Inner feature - When item is retrieved, the person who reported the lost item is notified)
+4. Search lost item (Search by location, name, type) including Item bookmarking (Users can bookmark lost items to keep track of them)
+5. App notifications (Users get notified. Example: '2 items were lost today at NSU, check if you find them.') (twice a day at 12PM and 6PM)
+6. Admin management (Review lost items, mark them as false information. Admin can block unnecessary users.)
+7. Activity Feed (Display recent lost and found reports on a real-time feed.) including Item bookmarking (Users can bookmark lost items to keep track of them)
+8. Social Sharing (Enable users to share lost item reports on social media to increase visibility.)
+9. In-App communication through mobile number (Allow users to communicate directly about found items.)
+10. English - Bangla language support
+11. Server management (A server such as a PC will manage all data processing)
+
+Each feature has been designed to create a seamless lost-and-found experience for users.
+
+
 
