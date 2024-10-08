@@ -123,12 +123,12 @@ GET /api/lost-items
 ]
 ```
 POST /api/lost-items
+
 Report a new lost item.
 
 Request:
 ```bash
 POST /api/lost-items
-```
 Body:
 ```json
 {
