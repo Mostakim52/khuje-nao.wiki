@@ -39,5 +39,33 @@ This wiki provides all the necessary information about the "Khuje Nao" lost-and-
 
 Each feature has been designed to create a seamless lost-and-found experience for users.
 
+# Installation
+
+Follow these steps to install and run the **Khuje Nao** app on your local machine.
+
+## Prerequisites
+- **Flutter SDK** (for frontend development)
+- **Python 3.x** (for backend development)
+- **SQLite** or another database for storage
+
+### Frontend (Flutter)
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/YourRepo/khuje-nao.git
+   cd khuje-nao/frontend
+   ```
+2. Install the Flutter dependencies:
+   ```bash
+   flutter pub get
+   ```
+3. Run the app:
+   ```bash
+   flutter run
+   ```
+
+### Backend (Python)
+
+
+
 
 
