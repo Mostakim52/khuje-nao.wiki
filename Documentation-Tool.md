@@ -26,7 +26,9 @@ Industry-Standard: Trusted and widely used in professional environments.
 
 
 ### HTML Documentation:
+![doc1](https://github.com/user-attachments/assets/a44c87a0-53e6-4902-b7a6-78bd6fe4228e)
 
+![doc2](https://github.com/user-attachments/assets/6cc452ad-649c-4c7d-b111-e4de1f499309)
 
 
 
