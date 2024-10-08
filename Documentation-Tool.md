@@ -17,4 +17,4 @@ Code Clarity: Encourages cleaner, more readable code.
 Industry-Standard: Trusted and widely used in professional environments.
 
 
-## Installation Link: {https://www.doxygen.nl/download.html}
+## Installation Link: [Doxygen]{https://www.doxygen.nl/download.html}
