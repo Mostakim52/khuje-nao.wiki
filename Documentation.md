@@ -121,7 +121,7 @@ GET /api/lost-items
   }
 ]
 ```
-# POST /api/lost-items
+### POST /api/lost-items
 
 Report a new lost item.
 
