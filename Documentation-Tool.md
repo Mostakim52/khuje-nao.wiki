@@ -1,4 +1,4 @@
-# We will use Doxygen for documentation tool.
+# We used Doxygen for documentation tool.
 
 ## Why Use Doxygen?
 
