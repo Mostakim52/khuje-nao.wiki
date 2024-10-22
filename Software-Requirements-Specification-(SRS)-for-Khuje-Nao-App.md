@@ -61,7 +61,7 @@ server or cloud infrastructure capable of handling real-time data processing and
 # **Requirements**
 
 ## **Functional Requirements**
-* _Login/Signup System:_
+* _Login/Signup System_
 * * Users must be able to sign up, log in, and log out. Optionally, an OTP (One-Time Password) system may be implemented for added security during signup
 or login.
 * * * Sub-story 1.1:
@@ -70,53 +70,78 @@ As a new user, I want to register with my email or phone number, so that I can c
 * * * Sub-story 1.2: As a registered user, I want to log in using my credentials, So that I can access my account and report items.
 <br/>Confirmation: A valid login leads to the home page. ”Remember me” functionality stores session details. Invalid login shows specific errors.
 
-* _Lost Item Reporting:_
+* _Lost Item Reporting_
 * * Users can report lost items by uploading images, adding a description, and providing the GPS location (displayed on a small map).
 * * * Sub-story 2.1: As a user, I want to report a lost item with an image and description, So that others can identify and help me find it.
 <br/>Confirmation: Users can upload images and input detailed descriptions in a form. A success message confirms submission.
 * * * Sub-story 2.2: As a user, I want to tag my lost item’s GPS location on a map, so that others know where it was last seen.
 <br/>Confirmation: The system shows a small map where users can drop a location pin.
 
-* _Found Item Reporting:_
+* _Found Item Reporting_
 * *  Users who find items can report them, and the system will notify the user who reported the lost item when it is found.
 * * * Sub-story 3.1: As a user, I want to submit a report when I find an item, so that the owner can be notified and claim it.
 <br/>Confirmation: A report form allows users to describe the found item with an image and location.
 * * * Sub-story 3.2: As a user, I want to notify the person who reported the lost item when I find it, so that they can recover their belongings quickly.
 <br/>Confirmation: Notifications are sent to the original reporter when a found report matches their lost item.
 
-* _Search Lost Item:_
+* _Search Lost Item_
 * * Users can search for lost items based on location, name, or type. Items can be bookmarked for future reference.
 * * * Sub-story 4.1: As a user, I want to search for lost items using filters like location, type, or name so that I can quickly find reports that match my search.
 <br/>Confirmation: Users can perform searches, and the results are displayed with relevant filters.
 * * * Sub-story 4.2: As a user, I want to bookmark items of interest, So that I can track updates and revisit those items easily.
 <br/>Confirmation: A bookmarked item appears in a user’s saved list.
 
-* _Notifications:_
+* _Notifications_
 * * Users will receive notifications twice daily at 12 PM and 6 PM. Example notification: “2 items were lost today at NSU, check if you find them.”
 * * * Sub-story 5.1: As a user, I want to receive daily notifications about new lost
 and found items, so that I stay updated and can help recover lost items.
 <br/>Confirmation: Notifications are automatically pushed twice a day, with a message like ”2 items were lost today at NSU.”
 
-* _Admin Management:_
+* _Admin Management_
 * * Admins can review lost and found item reports, mark false information, and block users if necessary.
 * * * Sub-story 6.1: As an admin, I want to review lost item reports and verify their authenticity, so that I can maintain a trustworthy platform.
 <br/>Confirmation: Admins can flag or remove reports marked as false and block users for repeated false information.
 * * * Sub-story 6.2: As an admin, I want to block users who abuse the platform, so that I can ensure only legitimate reports are made.
 <br/>Confirmation: Blocked users are restricted from posting further reports.
 
-* Activity Feed:
+* _Activity Feed_
 * * Users will see a real-time feed of recently reported lost and found items. Users can bookmark items from this feed.
 * * * Sub-story 7.1: As a user, I want to view a feed of recent lost and found item reports, so that I can stay informed of the latest activity.
 <br/>Confirmation: The feed updates in real-time, showing the latest submissions and status updates.
 * * * Sub-story 7.2: As a user, I want to bookmark items directly from the activity feed, so that I can quickly save any item that interests me.
 <br/>Confirmation: Users can bookmark items by tapping a button in the feed, saving it to their account.
 
-* Social Sharing:
+* _Social Sharing_
 * * Users can share lost or found item reports on social media platforms for increased visibility.
 * * * Sub-story 8.1: As a user, I want to share my lost or found report on social media, So that more people can help find or return the item.
 <br/>Confirmation: A shareable link is generated that users can post on platforms like Facebook or WhatsApp.
 
-* In-App Communication:
+* _In-App Communication_
 * * Users can communicate directly via phone numbers about lost or found items.
 * * * Sub-story 9.1: As a user who found an item, I want to contact the person who lost it through their mobile number, So that I can arrange the return of the item directly.
 <br/>Confirmation: Users can chat with each other within the app.
+
+* _Language Support_
+* * The app will support both English and Bangla languages.
+* * * Sub-story 10.1: As a user, I want to switch between English and Bangla languages in the app, so that I can comfortably use it in my preferred language.
+<br/>Confirmation: The app provides a toggle for switching languages, and the interface adjusts accordingly.
+
+* _Server Management_
+* * All data will be processed and managed through a server, ensuring real-time updates and notifications.
+* * * Sub-story 11.1: As an admin, I want a server to handle all data processing, so that the app can scale and manage real-time activity efficiently.
+<br/>Confirmation: All user data, reports, and notifications are processed and managed by the server in real-time.
+
+## **Non-Functional Requirements**
+### Performance 
+The app must be responsive with minimal latency, especially for GPS-related tasks and notifications.
+### Security
+User data, particularly mobile numbers and GPS location, must be securely encrypted.
+### Usability
+The app should be intuitive, with a clean and simple user interface supporting both English and Bangla languages.
+### Scalability
+The system should be able to handle a large number of users and reports as the app gains popularity.
+### Privacy
+User data will be protected in compliance with data protection laws, including consent before sharing information publicly.
+
+## **Link**
+https://drive.google.com/file/d/1_-qmJ1TMORQS80ReItzF53rspHe-b0Ig/view?usp=drive_link
