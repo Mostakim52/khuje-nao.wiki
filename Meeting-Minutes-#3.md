@@ -24,4 +24,5 @@ Action-4 | Mostakim, Ahnaf, Mushfiq, Emon | 02/31/2024
 <!--EndFragment-->
 
 </body>
-[CSE327_Meeting_Minutes_25th Nov.docx](https://github.com/user-attachments/files/17962595/CSE327_Meeting_Minutes_25th.Nov.docx)
+[CSE327_Meeting_Minutes_25th Nov.docx]
+(https://github.com/user-attachments/files/17962595/CSE327_Meeting_Minutes_25th.Nov.docx)
