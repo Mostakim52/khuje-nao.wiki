@@ -8,11 +8,11 @@
 * Divide project tasks.
 
 ## **Actions**
-* 1. Software architecture has been decided. We are going for MVC architecture.
-* 1. Mushfiq is doing Lost Item Reporting, found Item Reporting and Admin Management.
-* 1. Ahnaf is doing Search Lost Item and language support.
-* 1. Emon is doing activity feed and server management.
-* 1. Mostakim is doing In app communication, login/signup and social sharing.
+1. Software architecture has been decided. We are going for MVC architecture.
+1. Mushfiq is doing Lost Item Reporting, found Item Reporting and Admin Management.
+1. Ahnaf is doing Search Lost Item and language support.
+1. Emon is doing activity feed and server management.
+1. Mostakim is doing In app communication, login/signup and social sharing.
 
 <body>
 <!--StartFragment-->
