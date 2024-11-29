@@ -26,5 +26,4 @@ Action-4 | Mostakim, Ahnaf | 08/10/2024
 <!--EndFragment-->
 </body>
 
-</html>
-[CSE327_Meeting_Minutes_4th Oct.docx](https://github.com/user-attachments/files/17477841/CSE327_Meeting_Minutes_4th.Oct.docx)
+<br>[CSE327_Meeting_Minutes_4th Oct.docx]<br>https://github.com/user-attachments/files/17477841/CSE327_Meeting_Minutes_4th.Oct.docx
