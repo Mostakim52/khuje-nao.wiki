@@ -51,7 +51,12 @@ dart doc<br>
 Open the doc/api/index.html file in your browser to view the generated documentation.
 
 ### Example
+![image](https://github.com/user-attachments/assets/7eac9c0b-41d8-401b-96b8-f127d9de816b)
 
+![image](https://github.com/user-attachments/assets/170514a6-e8b7-41d2-a594-59399db3ef7e)
 
+![image](https://github.com/user-attachments/assets/379d86cd-29e1-46aa-85fd-e15a05954d0a)
+
+![image](https://github.com/user-attachments/assets/f3ec9e2d-aacc-4e7d-a1a6-64e0b400053c)
 
 
