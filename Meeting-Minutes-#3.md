@@ -1,4 +1,4 @@
-**Date/Location:** 04-10-24, Discord<br/>
+**Date/Location:** 25-11-24, Discord<br/>
 **Attendees:** Emon (E), Mushfiq (M), Ahnaf (A), Mostakim (MH)<br/>
 **Start Time:** 10:15 PM<br/>
 **End Time:** 1:24 AM<br/>
