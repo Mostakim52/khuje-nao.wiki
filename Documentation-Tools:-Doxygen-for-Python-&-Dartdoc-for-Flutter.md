@@ -1,6 +1,5 @@
-# We used Doxygen for documentation tool.
 
-## Why Use Doxygen?
+## Why Use Doxygen for python?
 
 Consistency: Provides standardized, professional-quality documentation.
 
@@ -29,6 +28,24 @@ Industry-Standard: Trusted and widely used in professional environments.
 ![doc1](https://github.com/user-attachments/assets/a44c87a0-53e6-4902-b7a6-78bd6fe4228e)
 
 ![doc2](https://github.com/user-attachments/assets/6cc452ad-649c-4c7d-b111-e4de1f499309)
+
+## Why Use Dartdoc for Flutter?
+Flutter/Dart Native: Specifically designed for Dart projects, ensuring deep integration.
+
+Readable Documentation: Generates clean, easy-to-navigate documentation from your code comments.
+
+HTML Output: Produces a web-based interface for browsing documentation.
+
+Encourages Best Practices: Helps maintain high-quality, well-documented code.
+
+How to Install and Run Dartdoc:
+Install Dartdoc: Dartdoc is included in the Dart SDK. 
+You can activate it with the following command:
+dart pub global activate dartdoc
+
+Generate Documentation: Navigate to your project directory and run:
+dart doc
+Open Documentation: Open the doc/api/index.html file in your browser to view the generated documentation.
 
 
 
