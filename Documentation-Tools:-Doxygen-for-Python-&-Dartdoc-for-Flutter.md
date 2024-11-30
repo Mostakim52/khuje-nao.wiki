@@ -38,16 +38,16 @@ HTML Output: Produces a web-based interface for browsing documentation.
 
 Encourages Best Practices: Helps maintain high-quality, well-documented code.
 
-#How to Install and Run Dartdoc:
-##Install Dartdoc
+## How to Install and Run Dartdoc:
+### Install Dartdoc
 Dartdoc is included in the Dart SDK. 
 You can activate it with the following command:<br>
 dart pub global activate dartdoc
 
-##Generate Documentation: 
+### Generate Documentation: 
 Navigate to your project directory and run:<br>
 dart doc<br>
-##Open Documentation
+### Open Documentation
 Open the doc/api/index.html file in your browser to view the generated documentation.
 
 
