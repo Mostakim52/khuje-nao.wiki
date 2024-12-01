@@ -11,7 +11,7 @@ and find lost items through a streamlined, user-friendly mobile application. It 
 to report items they have lost or found, search for lost items based on various criteria,
 and communicate with others about the retrieval of these items. This app aims to reduce
 the stress and time associated with finding lost items by leveraging community reporting,
-notifications, and GPS location tracking.
+and notifications.
 
 ## **Intended Audience**
 * App developers and testers: Responsible for creating, testing, and maintaining the application.
@@ -31,7 +31,7 @@ phone numbers. It will include an admin system for overseeing content and blocki
 when necessary.
 
 ## **Risk Definitions**
-Key risks include data privacy concerns, accuracy of GPS tracking, and ensuring proper
+Key risks include data privacy concerns, and ensuring proper
 admin oversight to prevent misuse of the platform.
 
 # **Overall Description**
@@ -47,7 +47,7 @@ assurance that their personal data, including mobile numbers and location data, 
 secure. Admins need a clear and efficient method to manage user reports.
 
 ## **Operating Environment**
-The app will run on Android and iOS platforms. The back-end will be managed on a
+The app will run on Android. The back-end will be managed on a
 server or cloud infrastructure capable of handling real-time data processing and storage.
 
 ## **Constraints**
@@ -55,7 +55,7 @@ server or cloud infrastructure capable of handling real-time data processing and
 * Privacy regulations must be adhered to for storing and sharing user information.
 
 ## **Assumptions**
-* Users will have GPS-enabled devices to provide location information.
+* Users will have Camera-enabled devices to provide necessary information.
 * Admins will have the necessary tools and authority to manage reports effectively.
 
 # **Requirements**
@@ -124,9 +124,9 @@ and found items, so that I stay updated and can help recover lost items.
 
 ## **Non-Functional Requirements**
 ### Performance 
-The app must be responsive with minimal latency, especially for GPS-related tasks and notifications.
+The app must be responsive with minimal latency, especially for Camera-related tasks and notifications.
 ### Security
-User data, particularly mobile numbers and GPS location, must be securely encrypted.
+User data, particularly mobile numbers and Email, must be securely encrypted.
 ### Usability
 The app should be intuitive, with a clean and simple user interface supporting both English and Bangla languages.
 ### Scalability
